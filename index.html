@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ZAM Foundation</title>
+<link rel="stylesheet" href="css/style.css" />
+<link rel="stylesheet" href="css/responsive.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/css/bootstrap.min.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/js/bootstrap.bundle.min.js"></script>
+<link rel="shortcut icon" type="image/x-icon" href="img/don/salary.png" />
+
+<style>
+/* Fade-in animation */
+.fade-in {
+  opacity: 0;
+  animation: fadeIn 1.5s forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Slide-in animation */
+.slide-in-left {
+  opacity: 0;
+  animation: slideInLeft 1.5s forwards;
+}
+
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-40px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.slide-in-right {
+  opacity: 0;
+  animation: slideInRight 1.5s forwards;
+}
+
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(40px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+/* Button hover animation */
+.btn1 {
+  transition: 0.3s ease;
+}
+.btn1:hover {
+  transform: scale(1.08);
+}
+</style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-dark">
+                <a class="navbar-brand" href="index.html">ZAM Foundation</a>
+                <button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-target="#navbarSupportedContent" data-toggle="collapse" type="button">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ml-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="donation.html">Donations</a></li>
+                        <li class="nav-item"><a class="nav-link" href="missions.html">Missions</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+<section class="home-sec" id="home">
+  <div class="container fade-in">
+    <div class="home-content">
+      <div class="row">
+        <div class="col-lg-6 align-item-center slide-in-left">
+          <div class="home-info">
+            <h1>Alone we can do little, together we can do so much</h1>
+            <h2>We <span>ZAM Foundation</span> manage wastage for needy peoples</h2>
+            <p>Make a difference today: donate to ZAM CORP and help improve lives.</p>
+            <div class="buttons">
+              <a href="payment.html" class="btn1">Donate now</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 order-first order-lg-last slide-in-right">
+          <div class="img-sec">
+            <img src="img/img-1.png" alt="home-image" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+<style>
+#donation {
+    display: flex;
+    background: blue;
+    color: white;
+    padding: 40px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.donation-container {
+    width: 45%;
+}
+
+.step {
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.donation-type button {
+    background: #fff;
+    color: black;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.donation-type .active {
+    background: #00a9b6;
+    color: white;
+}
+
+.donation-type button:hover {
+    background: #0099a5;
+    color: white;
+    transition: 0.3s ease;
+}
+
+.amount-boxes {
+    margin: 20px 0;
+}
+
+.amount-boxes button {
+    background: #fff;
+    color: #000;
+    padding: 12px 30px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    margin-right: 10px;
+    transition: 0.3s ease;
+}
+
+.amount-boxes .active {
+    background: #00a9b6;
+    color: white;
+}
+
+.amount-boxes button:hover {
+    background: #005f63; /* Hover color */
+    color: white;
+    transform: scale(1.05);
+}
+
+.other-input {
+    display: flex;
+    align-items: center;
+    background: white;
+    color: #000;
+    padding: 12px;
+    width: 220px;
+    border-radius: 8px;
+}
+
+.other-input input {
+    flex: 1;
+    border: none;
+    outline: none;
+    margin-left: 5px;
+}
+
+.info-text {
+    margin-top: 20px;
+}
+
+.cards img {
+    width: 70px;
+    margin-right: 10px;
+}
+
+.donation-image img {
+    width: 500px;
+    border-radius: 10px;
+}
+
+
+</style>
+<section id="style" style="background-color:#e9f6ff; padding:80px 0;">
+  <style>
+    .card {
+      background:#ffffff;
+      padding:40px 30px;
+      border-radius:12px;
+      text-align:center;
+      width:330px;
+      box-shadow:0 4px 16px rgba(0,0,0,0.08);
+      transition:all 0.4s ease;
+      cursor:pointer;
+    }
+
+    .card:hover {
+      background:#012169;  
+      transform:scale(1.05);
+      color:white;
+    }
+
+    .card:hover h3,
+    .card:hover p {
+      color:white;
+    }
+
+    .card:hover .icon {
+      background:white !important;
+      border:3px solid white;
+    }
+
+    .icon {
+      width:90px;
+      height:90px;
+      border-radius:50%;
+      margin:0 auto 20px;
+      background-size:cover;
+      background-position:center;
+      border:3px solid #00c389;
+      transition:all 0.3s ease;
+    }
+
+    .middle-card {
+      background:#00c389;
+      color:white;
+    }
+  </style>
+
+  <div style="text-align:center; max-width:800px; margin:auto;">
+    <h2 style="font-size:36px; color:#012169; margin-bottom:15px; font-weight:700;">
+      We Are In A Mission To Help The Helpless
+    </h2>
+  </div>
+
+  <div style="display:flex; justify-content:center; gap:30px; flex-wrap:wrap; margin-top:50px;">
+
+    <!-- Food Support -->
+    <div class="card">
+      <div class="icon" style="background-image:url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=800&q=60');"></div>
+      <h3 style="color:#012169;">Food Support</h3>
+      <p>We deliver nutritious meals to homeless families, children, and disaster-affected communities to fight hunger and improve health.</p>
+    </div>
+
+    <!-- Clean Water -->
+    <div class="card middle-card">
+      <div class="icon" style="background-image:url('https://images.unsplash.com/photo-1504208434309-cb69f4fe52b0?auto=format&fit=crop&w=800&q=60');"></div>
+      <h3>Clean Water Access</h3>
+      <p>We build wells and provide purified drinking water to areas suffering from water scarcity, ensuring health and hygiene.</p>
+    </div>
+
+    <!-- Shelter Assistance -->
+    <div class="card">
+      <div class="icon" style="background-image:url('https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=800&q=60');"></div>
+      <h3 style="color:#012169;">Shelter Assistance</h3>
+      <p>We provide safe housing, temporary camps, and emergency shelters to displaced families and disaster survivors.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="causes" style="background-color:#f3fbff; padding:80px 0;">
+    <style>
+        .causes-container {
+            max-width: 1100px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .section-title {
+            color: blue;
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+
+        .section-heading {
+            font-size: 36px;
+            color: #012169;
+            font-weight: 700;
+            margin-bottom: 50px;
+        }
+
+        .causes-boxes {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .cause-card {
+            width: 330px;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            text-align: left;
+        }
+
+        .cause-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+        }
+
+        .cause-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .cause-content {
+            padding: 20px;
+        }
+
+        .cause-title {
+            color: #012169;
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .progress-container {
+            width: 100%;
+            height: 6px;
+            border-radius: 4px;
+            background: #e6e6e6;
+            margin-bottom: 10px;
+        }
+
+        .progress-bar {
+            height: 100%;
+            border-radius: 4px;
+            background:blue;
+        }
+
+        .progress-text {
+            display: flex;
+            justify-content: space-between;
+            font-size: 14px;
+            margin-top: 10px;
+            color: #444;
+        }
+
+        .raised {
+            color: #012169;
+            font-weight: 600;
+        }
+
+        body {
+            background-color: #f7fcff; /* Very subtle sky blue, almost white */
+        }
+
+
+    </style>
+
+    <div class="causes-container">
+        <p class="section-title">Our Cases You Can See</p>
+        <h2 class="section-heading">Explore Our Latest Causes<br> That We Work On</h2>
+
+        <div class="causes-boxes">
+
+            <!-- Education Card -->
+            <div class="cause-card">
+                <img src="https://www.thelifeyoucansave.org/wp-content/uploads/2023/04/Educate-Girls-3.png" alt="Education Help" class="cause-image">
+                <div class="cause-content">
+                    <p class="cause-title">Ensure Education For Every Poor Child</p>
+
+                    <div class="progress-container">
+                        <div class="progress-bar" style="width: 70%;"></div>
+                    </div>
+                    <div class="progress-text">
+                        <span>70%</span>
+                        <span class="raised">Raised: $20,000</span>
+                        <span>Goal: $35,000</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Healthy Food Card -->
+            <div class="cause-card">
+                <img src="https://static.independent.co.uk/s3fs-public/thumbnails/image/2020/03/18/17/istock-1127566187.jpg" alt="Food Help" class="cause-image">
+                <div class="cause-content">
+                    <p class="cause-title">Providing Healthy Food For The Children</p>
+
+                    <div class="progress-container">
+                        <div class="progress-bar" style="width: 25%;"></div>
+                    </div>
+                    <div class="progress-text">
+                        <span>25%</span>
+                        <span class="raised">Raised: $10,000</span>
+                        <span>Goal: $35,000</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Drinking Water Card -->
+            <div class="cause-card">
+                <img src="https://hopeforhealingfoundation.org/wp-content/uploads/2018/05/safedrinkingwater-e1527196474628.jpg" alt="Water Help" class="cause-image">
+                <div class="cause-content">
+                    <p class="cause-title">Supply Drinking Water For The People</p>
+
+                    <div class="progress-container">
+                        <div class="progress-bar" style="width: 50%;"></div>
+                    </div>
+                    <div class="progress-text">
+                        <span>50%</span>
+                        <span class="raised">Raised: $17,500</span>
+                        <span>Goal: $35,000</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<footer class="fade-in">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-4">
+        <div class="col-one">
+          <h4>ZAM Foundation</h4>
+          <p>Address : Foundation Islamabad</p>
+          <p>Contact No : 033******78 <a href="tel:123***********666">123***********666</a> <a href="tel:+92 30059****59">+92 30059****59</a></p>
+          <p>Email : <a href="mailto:foundation@gmail.com">foundation@gmail.com</a></p>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <div class="col-two">
+          <h4>Important Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="donation.html">Donations</a></li>
+            <li><a href="missions.html">Missions</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <div class="col-one">
+          <h4>Social Media</h4>
+          <p>Copyright © 2023 | All Right Reserved</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

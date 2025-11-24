@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta content="IE=edge" http-equiv="X-UA-Compatible" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>ZAM Foundation</title>
+
+    <link href="css/style.css" rel="stylesheet" />
+    <link href="css/responsive.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="img/don/salary.png" rel="shortcut icon" type="image/x-icon" />
+
+    <style>
+        body {
+            background-color: #f0fbff; /* Super light sky blue */
+        }
+
+        /* Fade-in sections */
+        .fade-in-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease-out;
+        }
+
+            .fade-in-scroll.visible {
+                opacity: 1;
+                transform: translateY(0);
+            }
+
+        /* Button hover effect */
+        .btn-primary, .btn-secondary {
+            transition: all 0.3s ease;
+        }
+
+            .btn-primary:hover {
+                transform: scale(1.05);
+                box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            }
+
+            .btn-secondary:hover {
+                transform: scale(1.05);
+                box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            }
+
+        /* Form focus effect */
+        .form-control:focus {
+            box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+            border-color: #007bff;
+        }
+
+        /* Heading animation */
+        .heading {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.6s ease-out;
+        }
+
+            .heading.visible {
+                opacity: 1;
+                transform: translateY(0);
+            }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-dark">
+                <a class="navbar-brand" href="index.html">ZAM Foundation</a>
+                <button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-target="#navbarSupportedContent" data-toggle="collapse" type="button">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ml-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home <span class="sr-only">(current)</span></a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="donation.html">Donations</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="missions.html">Missions</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="heading fade-in-scroll">
+                <h2>Connect With Us</h2>
+                <p>Fill this form, our team will collect your <span>Donation</span> or <span>Wastage</span> from your place.</p>
+            </div>
+            <div class="row mt-5 fade-in-scroll">
+                <div class="col-lg-12">
+                    <form action="backend/submit.php" id="contactForm" method="post" novalidate="">
+                        <div id="formError" role="alert" style="color:red;margin-bottom:8px;"></div>
+                        <div class="row">
+                            <div class="col-lg-6">
+                                <div class="form-group">
+                                    <label for="name">Your Name</label>
+                                    <input class="form-control" id="name" name="name" placeholder="Your Name" required type="text" />
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Your Email</label>
+                                    <input class="form-control" id="email" name="email" placeholder="Your Email" required type="email" />
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <div class="form-group">
+                                    <label for="message">Message</label>
+<textarea class="form-control" id="message" name="message" placeholder="Your Message" required rows="5"></textarea>
+                                </div>
+                            </div>
+                            <div class="col-lg-12 mt-3">
+                                <button aria-label="Send Message" class="btn btn-primary" type="submit">Send Message</button>
+                                <button aria-label="Reset" class="btn btn-secondary" type="reset">Reset</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="col-one">
+                        <h4>ZAM Foundation</h4>
+                        <p>Address : Foundation Islamabad</p>
+                        <p>Contact No : 033******78 <a href="tel:123***********666">123***********666</a> <a href="tel: +92 30059****59">+92 30059****59</a></p>
+                        <p>Email : <a href="mailto:foundation@gmail.com">foundation@gmail.com</a></p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="col-two">
+                        <h4>Important Links</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="donation.html">Donations</a></li>
+                            <li><a href="missions.html">Missions</a></li>
+                            <li><a href="about.html">About us</a></li>
+                            <li><a href="contact.html">Contact us</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="col-one">
+                        <h4>Social Media</h4>
+                        <p>Copyright © 2023 | All Right Reserved</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            // Navbar active link
+            const navLinks = document.querySelectorAll(".navbar-nav .nav-link");
+            const current = window.location.pathname.split("/").pop() || "index.html";
+            navLinks.forEach(link => {
+                let href = link.getAttribute("href");
+                if (href === current) {
+                    link.parentElement.classList.add("active");
+                    link.setAttribute("aria-current", "page");
+                } else {
+                    link.parentElement.classList.remove("active");
+                    link.removeAttribute("aria-current");
+                }
+            });
+
+            // Form validation
+            const form = document.getElementById('contactForm');
+            if (form) {
+                form.addEventListener('submit', function (e) {
+                    let name = form.querySelector('#name').value.trim();
+                    let email = form.querySelector('#email').value.trim();
+                    let message = form.querySelector('#message').value.trim();
+                    const errEl = document.getElementById('formError');
+                    errEl.textContent = '';
+                    if (name.length < 2) { errEl.textContent = 'Please enter your full name.'; e.preventDefault(); return; }
+                    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                    if (!emailRegex.test(email)) { errEl.textContent = 'Please enter a valid email address.'; e.preventDefault(); return; }
+                    if (message.length < 5) { errEl.textContent = 'Message is too short.'; e.preventDefault(); return; }
+                    form.querySelector('button[type="submit"]').disabled = true;
+                });
+            }
+
+            // Scroll fade-in animation
+            const scrollElements = document.querySelectorAll('.fade-in-scroll');
+            const elementInView = (el, offset = 0) => el.getBoundingClientRect().top <= (window.innerHeight - offset);
+            const displayScrollElement = (el) => el.classList.add('visible');
+            const handleScrollAnimation = () => {
+                scrollElements.forEach(el => {
+                    if (elementInView(el, 100)) {
+                        displayScrollElement(el);
+                    }
+                });
+            };
+            window.addEventListener('scroll', handleScrollAnimation);
+            handleScrollAnimation(); // Trigger on load
+        });
+    </script>
+
+</body>
+</html>
